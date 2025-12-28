@@ -1,0 +1,545 @@
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1727248389587880, "dur":2011, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389589907, "dur":286, "ph":"X", "name": "Tundra",  "args": { "detail":"RemoveStaleOutputs" }}
+,{ "pid":12345, "tid":0, "ts":1727248389590236, "dur":51, "ph":"X", "name": "Tundra",  "args": { "detail":"PrepareNodes" }}
+,{ "pid":12345, "tid":0, "ts":1727248389590287, "dur":1350, "ph":"X", "name": "Tundra",  "args": { "detail":"BuildQueueInit" }}
+,{ "pid":12345, "tid":0, "ts":1727248389591749, "dur":1667, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389593416, "dur":1, "ph":"X", "name": "SortWorkingStack",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389883469, "dur":200, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389883670, "dur":32, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389883703, "dur":12, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389883715, "dur":661, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389884376, "dur":359, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389884736, "dur":21, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389884757, "dur":7, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389884764, "dur":19, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389884783, "dur":5, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389884788, "dur":113, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389884902, "dur":6, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389884908, "dur":16, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389884924, "dur":5, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389884929, "dur":18, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389884947, "dur":5, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389884952, "dur":16, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389884968, "dur":5, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389884973, "dur":16, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389884989, "dur":4, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389884993, "dur":12, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389885005, "dur":5, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389885010, "dur":15, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389885025, "dur":5, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389885030, "dur":14, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389885044, "dur":5, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389885049, "dur":15, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389885064, "dur":4, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389885068, "dur":407, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389885475, "dur":7, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389885482, "dur":22, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389885504, "dur":118, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389885622, "dur":753, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389886375, "dur":1, "ph":"X", "name": "SharedResourceDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389886419, "dur":6, "ph":"X", "name": "BuildQueueDestroyTail",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389886508, "dur":6992, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1727248389592185, "dur":1391, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1727248389593576, "dur":3859, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1727248389597436, "dur":65, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":1, "ts":1727248389598103, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1727248389641730, "dur":5931, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":1, "ts":1727248389647706, "dur":95, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1727248389647807, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1727248389647819, "dur":8886, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1727248389656733, "dur":34, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1727248389656772, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1727248389656785, "dur":9009, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1727248389665824, "dur":28, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1727248389665858, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1727248389665872, "dur":11585, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1727248389690056, "dur":50, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.Burst.Cecil.Pdb.dll" }}
+,{ "pid":12345, "tid":1, "ts":1727248389690113, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1727248389690125, "dur":17510, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.Burst.Cecil.Pdb.dll" }}
+,{ "pid":12345, "tid":1, "ts":1727248389707668, "dur":34, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":1, "ts":1727248389707708, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1727248389707719, "dur":15304, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":1, "ts":1727248389723063, "dur":25, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":1, "ts":1727248389723094, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1727248389723105, "dur":20582, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":1, "ts":1727248389743738, "dur":438, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":1, "ts":1727248389744181, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1727248389744193, "dur":40910, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":1, "ts":1727248389785131, "dur":98260, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1727248389592476, "dur":1127, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1727248389593604, "dur":3805, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1727248389597415, "dur":82, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":2, "ts":1727248389597940, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1727248389619034, "dur":8543, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":2, "ts":1727248389627606, "dur":41, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1727248389627653, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1727248389627664, "dur":4518, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1727248389632215, "dur":25, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UNETModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1727248389632245, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1727248389632256, "dur":8459, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UNETModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1727248389640764, "dur":54, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1727248389640825, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1727248389640840, "dur":6490, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1727248389647377, "dur":30, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1727248389647415, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1727248389647435, "dur":14043, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1727248389661514, "dur":41, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":2, "ts":1727248389661561, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1727248389661572, "dur":17829, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":2, "ts":1727248389679452, "dur":3927, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":2, "ts":1727248389683386, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1727248389683445, "dur":24310, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":2, "ts":1727248389707782, "dur":25, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":2, "ts":1727248389707812, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1727248389707824, "dur":12052, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":2, "ts":1727248389719903, "dur":28, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":2, "ts":1727248389719936, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1727248389719946, "dur":26169, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":2, "ts":1727248389746139, "dur":94876, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":2, "ts":1727248389841029, "dur":5, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1727248389841048, "dur":1695, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":2, "ts":1727248389842772, "dur":40387, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1727248389593653, "dur":21, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1727248389593674, "dur":3732, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1727248389597414, "dur":70, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1727248389597540, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1727248389600417, "dur":7272, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":3, "ts":1727248389607736, "dur":43, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":3, "ts":1727248389607783, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1727248389607794, "dur":85065, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":3, "ts":1727248389692895, "dur":404, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.2D.SpriteShape.Runtime.dll" }}
+,{ "pid":12345, "tid":3, "ts":1727248389693305, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1727248389693316, "dur":17038, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.2D.SpriteShape.Runtime.dll" }}
+,{ "pid":12345, "tid":3, "ts":1727248389710378, "dur":26, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":3, "ts":1727248389710409, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1727248389710420, "dur":14676, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":3, "ts":1727248389725122, "dur":25, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":3, "ts":1727248389725153, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1727248389725164, "dur":29743, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":3, "ts":1727248389754954, "dur":34, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":3, "ts":1727248389754993, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1727248389755013, "dur":4360, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":3, "ts":1727248389759410, "dur":124260, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1727248389592106, "dur":1382, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1727248389593497, "dur":3897, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1727248389597414, "dur":2, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"WriteText Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info" }}
+,{ "pid":12345, "tid":4, "ts":1727248389597423, "dur":52, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1727248389597484, "dur":4, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/app.info" }}
+,{ "pid":12345, "tid":4, "ts":1727248389597745, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1727248389617275, "dur":8955, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/app.info" }}
+,{ "pid":12345, "tid":4, "ts":1727248389626241, "dur":58, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389626308, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1727248389626327, "dur":4628, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389630985, "dur":49, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389631040, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1727248389631052, "dur":10611, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389641710, "dur":30, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389641759, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1727248389641771, "dur":13527, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389655339, "dur":1035, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389656384, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1727248389656400, "dur":9467, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389666202, "dur":34, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389666244, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1727248389666256, "dur":15164, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389681450, "dur":31, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389681487, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1727248389681504, "dur":10421, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389692025, "dur":28, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.Burst.Cecil.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389692058, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1727248389692069, "dur":26346, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.Burst.Cecil.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389718441, "dur":23, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389718469, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1727248389718519, "dur":14699, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389733570, "dur":777, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389734402, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1727248389734424, "dur":28141, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":4, "ts":1727248389762616, "dur":121111, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1727248389592713, "dur":1020, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1727248389593734, "dur":3666, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1727248389597414, "dur":105, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":5, "ts":1727248389597534, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1727248389600878, "dur":6092, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":5, "ts":1727248389607003, "dur":21, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":5, "ts":1727248389607030, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1727248389607078, "dur":3050, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":5, "ts":1727248389610149, "dur":19, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":5, "ts":1727248389610225, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1727248389610934, "dur":26077, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":5, "ts":1727248389637068, "dur":71, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UIElementsNativeModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1727248389637148, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1727248389637168, "dur":5620, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UIElementsNativeModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1727248389642812, "dur":26, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1727248389642844, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1727248389642855, "dur":5793, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1727248389648673, "dur":31, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1727248389648709, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1727248389648720, "dur":12050, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1727248389660819, "dur":58, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1727248389660894, "dur":5, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1727248389660937, "dur":13209, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1727248389674177, "dur":29, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1727248389674212, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1727248389674224, "dur":14042, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1727248389688315, "dur":1432, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.Burst.dll" }}
+,{ "pid":12345, "tid":5, "ts":1727248389689753, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1727248389689766, "dur":19132, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.Burst.dll" }}
+,{ "pid":12345, "tid":5, "ts":1727248389708928, "dur":24, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":5, "ts":1727248389708957, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1727248389708967, "dur":14726, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":5, "ts":1727248389723721, "dur":24, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":5, "ts":1727248389723750, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1727248389723761, "dur":12599, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":5, "ts":1727248389736419, "dur":43, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":5, "ts":1727248389736471, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1727248389736511, "dur":2840, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":5, "ts":1727248389739378, "dur":30, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":5, "ts":1727248389739413, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1727248389739429, "dur":47596, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":5, "ts":1727248389787046, "dur":96428, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1727248389593021, "dur":743, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1727248389593764, "dur":3639, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1727248389597451, "dur":161, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":6, "ts":1727248389597617, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1727248389615327, "dur":11650, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":6, "ts":1727248389627011, "dur":26, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389627042, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1727248389627052, "dur":4785, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389631869, "dur":26, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389632088, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1727248389632103, "dur":8515, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389640682, "dur":34, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389640724, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1727248389640737, "dur":6688, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389647458, "dur":36, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389647500, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1727248389647512, "dur":9223, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389656772, "dur":33, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389656811, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1727248389656823, "dur":12693, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389669567, "dur":32, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389669605, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1727248389669634, "dur":14797, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389684458, "dur":2749, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.InputSystem.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389687214, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1727248389687228, "dur":19237, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.InputSystem.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389706507, "dur":324, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.2D.Animation.Runtime.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389706837, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1727248389706851, "dur":11922, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.2D.Animation.Runtime.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389718799, "dur":25, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389718829, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1727248389718840, "dur":29254, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":6, "ts":1727248389748141, "dur":31, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/level0" }}
+,{ "pid":12345, "tid":6, "ts":1727248389748177, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1727248389748187, "dur":39966, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/level0" }}
+,{ "pid":12345, "tid":6, "ts":1727248389788169, "dur":95006, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1727248389593293, "dur":493, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1727248389593786, "dur":3677, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1727248389597469, "dur":67, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":7, "ts":1727248389597543, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1727248389600355, "dur":6683, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":7, "ts":1727248389607068, "dur":32, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":7, "ts":1727248389607105, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1727248389607117, "dur":3003, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":7, "ts":1727248389610148, "dur":6925, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer.exe" }}
+,{ "pid":12345, "tid":7, "ts":1727248389617083, "dur":7, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1727248389617107, "dur":5304, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer.exe" }}
+,{ "pid":12345, "tid":7, "ts":1727248389622434, "dur":35, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1727248389622473, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1727248389622481, "dur":18812, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1727248389641329, "dur":45, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1727248389641381, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1727248389641392, "dur":6242, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1727248389647665, "dur":26, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1727248389647707, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1727248389647716, "dur":13674, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1727248389661422, "dur":33, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1727248389661462, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1727248389661474, "dur":22576, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1727248389684077, "dur":282, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.InternalAPIEngineBridge.001.dll" }}
+,{ "pid":12345, "tid":7, "ts":1727248389684367, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1727248389684382, "dur":25727, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.InternalAPIEngineBridge.001.dll" }}
+,{ "pid":12345, "tid":7, "ts":1727248389710135, "dur":112, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Runtime.dll" }}
+,{ "pid":12345, "tid":7, "ts":1727248389710254, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1727248389710265, "dur":46156, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Runtime.dll" }}
+,{ "pid":12345, "tid":7, "ts":1727248389756456, "dur":127301, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1727248389593370, "dur":435, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1727248389593806, "dur":3669, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1727248389597476, "dur":73, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":8, "ts":1727248389597575, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1727248389600994, "dur":6357, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":8, "ts":1727248389607383, "dur":27, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":8, "ts":1727248389607415, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1727248389607426, "dur":10120, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":8, "ts":1727248389617603, "dur":56, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1727248389617666, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1727248389618076, "dur":8607, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1727248389626710, "dur":29, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1727248389626745, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1727248389626757, "dur":4390, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1727248389631174, "dur":68, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1727248389631249, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1727248389631276, "dur":9151, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1727248389640471, "dur":32, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1727248389640510, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1727248389640521, "dur":10332, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1727248389650925, "dur":30, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1727248389650961, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1727248389650973, "dur":24939, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1727248389675942, "dur":29, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1727248389675977, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1727248389676145, "dur":23075, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1727248389699277, "dur":1832, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.2D.IK.Runtime.dll" }}
+,{ "pid":12345, "tid":8, "ts":1727248389701118, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1727248389701161, "dur":83950, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.2D.IK.Runtime.dll" }}
+,{ "pid":12345, "tid":8, "ts":1727248389785133, "dur":98192, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1727248389593841, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1727248389593841, "dur":3556, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1727248389597413, "dur":78, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":9, "ts":1727248389597805, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1727248389618814, "dur":8790, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":9, "ts":1727248389627637, "dur":38, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1727248389627681, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1727248389627691, "dur":11453, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1727248389639353, "dur":870, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":9, "ts":1727248389640232, "dur":19, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1727248389640268, "dur":4361, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":9, "ts":1727248389644738, "dur":29, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1727248389644773, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1727248389644785, "dur":12515, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1727248389657344, "dur":30, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1727248389657379, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1727248389657390, "dur":12005, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1727248389669675, "dur":33, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1727248389669715, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1727248389669726, "dur":53631, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1727248389723382, "dur":486, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":9, "ts":1727248389723874, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1727248389723884, "dur":31265, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":9, "ts":1727248389755182, "dur":40, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":9, "ts":1727248389755227, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1727248389755240, "dur":15480, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":9, "ts":1727248389770767, "dur":112719, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1727248389593929, "dur":1, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1727248389593930, "dur":3494, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1727248389597425, "dur":72, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":10, "ts":1727248389598000, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1727248389638512, "dur":4837, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":10, "ts":1727248389643377, "dur":31, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1727248389643414, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1727248389643425, "dur":9540, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1727248389652995, "dur":30, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1727248389653030, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1727248389653040, "dur":15849, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1727248389668929, "dur":37, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1727248389668972, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1727248389668984, "dur":17683, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1727248389686694, "dur":29, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.Burst.Unsafe.dll" }}
+,{ "pid":12345, "tid":10, "ts":1727248389686728, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1727248389686739, "dur":16184, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.Burst.Unsafe.dll" }}
+,{ "pid":12345, "tid":10, "ts":1727248389702957, "dur":330, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.2D.Common.Runtime.dll" }}
+,{ "pid":12345, "tid":10, "ts":1727248389703293, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1727248389703307, "dur":14734, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.2D.Common.Runtime.dll" }}
+,{ "pid":12345, "tid":10, "ts":1727248389718071, "dur":27, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":10, "ts":1727248389718103, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1727248389718115, "dur":12596, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":10, "ts":1727248389730750, "dur":28, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":10, "ts":1727248389730784, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1727248389730799, "dur":15738, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":10, "ts":1727248389746571, "dur":28, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/resources.assets" }}
+,{ "pid":12345, "tid":10, "ts":1727248389746604, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1727248389746614, "dur":13468, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/resources.assets" }}
+,{ "pid":12345, "tid":10, "ts":1727248389760131, "dur":123612, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1727248389594262, "dur":1, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1727248389594263, "dur":3149, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1727248389597413, "dur":73, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":11, "ts":1727248389597661, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1727248389616142, "dur":10881, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":11, "ts":1727248389627054, "dur":43, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389627194, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1727248389627207, "dur":5425, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389632660, "dur":40, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389632706, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1727248389632717, "dur":4694, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389637453, "dur":42, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389637502, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1727248389637517, "dur":6681, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389644227, "dur":25, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389644301, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1727248389644313, "dur":12603, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389656951, "dur":27, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389656983, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1727248389656995, "dur":16988, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389674016, "dur":30, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389674052, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1727248389674068, "dur":7455, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389681553, "dur":1028, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389682587, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1727248389682599, "dur":25056, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389707688, "dur":27, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389707720, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1727248389707731, "dur":18275, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389726035, "dur":25, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389726086, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1727248389726098, "dur":44648, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":11, "ts":1727248389770788, "dur":112708, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1727248389594477, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1727248389594477, "dur":2971, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1727248389597449, "dur":51, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":12, "ts":1727248389598196, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1727248389643491, "dur":8256, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":12, "ts":1727248389651789, "dur":50, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1727248389651844, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1727248389651855, "dur":14543, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1727248389666429, "dur":35, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1727248389666471, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1727248389666481, "dur":14978, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":12, "ts":1727248389681494, "dur":1128, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":12, "ts":1727248389682628, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1727248389682639, "dur":8761, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":12, "ts":1727248389691432, "dur":29, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.Burst.Cecil.Mdb.dll" }}
+,{ "pid":12345, "tid":12, "ts":1727248389691467, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1727248389691478, "dur":30058, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.Burst.Cecil.Mdb.dll" }}
+,{ "pid":12345, "tid":12, "ts":1727248389721565, "dur":23, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":12, "ts":1727248389721593, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1727248389721603, "dur":34576, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":12, "ts":1727248389756211, "dur":126941, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1727248389594708, "dur":1, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1727248389594709, "dur":2729, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1727248389597440, "dur":71, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":13, "ts":1727248389598206, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1727248389644473, "dur":7044, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":13, "ts":1727248389651565, "dur":50, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1727248389651620, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1727248389651632, "dur":13564, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1727248389665238, "dur":30, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1727248389665274, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1727248389665287, "dur":12893, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":13, "ts":1727248389678308, "dur":2355, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":13, "ts":1727248389680672, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1727248389680694, "dur":7870, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":13, "ts":1727248389688595, "dur":32, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.Burst.Cecil.Rocks.dll" }}
+,{ "pid":12345, "tid":13, "ts":1727248389688632, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1727248389688645, "dur":19621, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.Burst.Cecil.Rocks.dll" }}
+,{ "pid":12345, "tid":13, "ts":1727248389708292, "dur":24, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":13, "ts":1727248389708321, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1727248389708332, "dur":17165, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":13, "ts":1727248389725522, "dur":27, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":13, "ts":1727248389725554, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1727248389725564, "dur":20653, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":13, "ts":1727248389746250, "dur":1425, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":13, "ts":1727248389747729, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":13, "ts":1727248389747742, "dur":16171, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":13, "ts":1727248389763952, "dur":119679, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1727248389594989, "dur":1, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1727248389594990, "dur":2463, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1727248389597454, "dur":79, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":14, "ts":1727248389597538, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1727248389600820, "dur":6561, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":14, "ts":1727248389607409, "dur":250, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389607665, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1727248389608151, "dur":8982, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389617186, "dur":37, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389617229, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1727248389620197, "dur":2045, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389622272, "dur":36, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389622314, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1727248389622349, "dur":8721, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389631096, "dur":23, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389631124, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1727248389631134, "dur":9740, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389640910, "dur":36, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389640952, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1727248389640962, "dur":6426, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389647431, "dur":44, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389647482, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1727248389647516, "dur":14229, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389661780, "dur":33, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389661819, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1727248389661830, "dur":13640, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389675500, "dur":31, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389675537, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1727248389675548, "dur":17478, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389693054, "dur":280, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.2D.PixelPerfect.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389693340, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1727248389693352, "dur":20943, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.2D.PixelPerfect.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389714320, "dur":25, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389714350, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1727248389714362, "dur":19313, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389733705, "dur":146927, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Plugins/x86_64/lib_burst_generated.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389880642, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":14, "ts":1727248389881447, "dur":1544, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Plugins/x86_64/lib_burst_generated.dll" }}
+,{ "pid":12345, "tid":14, "ts":1727248389883025, "dur":3, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Player" }}
+,{ "pid":12345, "tid":14, "ts":1727248389883029, "dur":0, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389595231, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389595232, "dur":2234, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389597466, "dur":79, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":15, "ts":1727248389597551, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389600645, "dur":7112, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":15, "ts":1727248389607787, "dur":35, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":15, "ts":1727248389607827, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389607857, "dur":11080, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":15, "ts":1727248389618991, "dur":51, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389619048, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389619112, "dur":2213, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389621354, "dur":32, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389621392, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389621422, "dur":5394, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389626844, "dur":27, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389626876, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389626887, "dur":5674, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389632585, "dur":119, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389632711, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389632723, "dur":8004, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389640768, "dur":39, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389640813, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389640828, "dur":6889, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389647747, "dur":29, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389647782, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389647792, "dur":9372, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389657223, "dur":29, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389657259, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389657269, "dur":10384, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389667721, "dur":34, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389667761, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389667771, "dur":14644, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389682444, "dur":2797, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.Mathematics.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389685267, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389685279, "dur":7447, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.Mathematics.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389692769, "dur":1213, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.2D.Tilemap.Extras.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389693989, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389694001, "dur":18237, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.2D.Tilemap.Extras.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389712264, "dur":25, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389712294, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389712305, "dur":27534, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":15, "ts":1727248389739883, "dur":26, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":15, "ts":1727248389739933, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":15, "ts":1727248389739945, "dur":16906, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":15, "ts":1727248389756883, "dur":126809, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1727248389595361, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1727248389595362, "dur":2079, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1727248389597442, "dur":167, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":16, "ts":1727248389597614, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1727248389602145, "dur":5281, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":16, "ts":1727248389607591, "dur":102, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":16, "ts":1727248389607700, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1727248389607998, "dur":34550, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":16, "ts":1727248389642591, "dur":23, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1727248389642619, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1727248389642626, "dur":5414, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1727248389648453, "dur":1025, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1727248389649486, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1727248389649517, "dur":26418, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":16, "ts":1727248389675965, "dur":14595, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":16, "ts":1727248389690623, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1727248389690634, "dur":18468, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":16, "ts":1727248389709152, "dur":27, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":16, "ts":1727248389709186, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1727248389709197, "dur":45990, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":16, "ts":1727248389755249, "dur":422, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/boot.config" }}
+,{ "pid":12345, "tid":16, "ts":1727248389755677, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":16, "ts":1727248389755691, "dur":15021, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/Unity/Unity Games/Bullet Destroyer 0.6/Bullet Destroyer_Data/boot.config" }}
+,{ "pid":12345, "tid":16, "ts":1727248389770762, "dur":112787, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1727248389896392, "dur":5131, "ph":"X", "name": "ProfilerWriteOutput" }
+,
